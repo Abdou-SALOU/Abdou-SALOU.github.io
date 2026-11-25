@@ -11,7 +11,7 @@
     "name": "rolldown-runtime"
   },
   "app/components/motion.tsx": {
-    "file": "assets/motion-C1ZY--SF.js",
+    "file": "assets/motion-DLj_TnJ6.js",
     "name": "motion",
     "src": "app/components/motion.tsx",
     "isDynamicEntry": true,
@@ -31,7 +31,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "assets/layout-segment-context-BIlvGglH.js",
+    "file": "assets/layout-segment-context-H-8amkoD.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -42,7 +42,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "assets/index-BfiAIULI.js",
+    "file": "assets/index-BgyLG6yf.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
